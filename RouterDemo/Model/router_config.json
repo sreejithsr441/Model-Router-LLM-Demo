@@ -1,0 +1,71 @@
+{
+  "labels": [
+    "on_device",
+    "pcc",
+    "frontier"
+  ],
+  "max_length": 128,
+  "input_format": "len {bucket} | {prompt}",
+  "length_buckets": [
+    [
+      "xs",
+      8
+    ],
+    [
+      "s",
+      30
+    ],
+    [
+      "m",
+      120
+    ],
+    [
+      "l",
+      500
+    ],
+    [
+      "xl",
+      2000
+    ],
+    [
+      "xxl",
+      null
+    ]
+  ],
+  "thresholds": {
+    "t_cloud": 0.5666,
+    "t_frontier": 0.2614
+  },
+  "decision_rule": "frontier if p[frontier] >= t_frontier; else pcc if p[pcc]+p[frontier] >= t_cloud; else on_device",
+  "teacher": "Qwen/Qwen3-4B-Instruct-2507",
+  "metrics": {
+    "val_examples": 1620,
+    "argmax_agreement_with_teacher": 0.7512345679012346,
+    "routed_agreement_with_teacher": 0.7475308641975309,
+    "under_route_rate": 0.1419753086419753,
+    "over_route_rate": 0.11049382716049383,
+    "routed_share": {
+      "on_device": 0.4419753086419753,
+      "pcc": 0.4080246913580247,
+      "frontier": 0.15
+    },
+    "teacher_share": {
+      "on_device": 0.42777777777777776,
+      "pcc": 0.39753086419753086,
+      "frontier": 0.17469135802469135
+    },
+    "relative_cost_vs_always_frontier": 0.21800411522633745,
+    "thresholds": {
+      "t_cloud": 0.5666,
+      "t_frontier": 0.2614
+    },
+    "threshold_mode": "target_share",
+    "target_share": {
+      "on_device": 0.45,
+      "pcc": 0.4,
+      "frontier": 0.15
+    },
+    "label_mode": "rank",
+    "sanity_set_agreement": 0.75
+  }
+}
