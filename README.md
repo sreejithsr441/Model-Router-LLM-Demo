@@ -15,11 +15,8 @@ long the decision took. It **only routes**; it doesn't generate answers.
 ## Screenshots
 
 <p align="center">
-  <img width="1206" height="2622" alt="Screenshot iPhone 17 Pro 10-12-2026 at 11 30 48 AM" src="https://github.com/user-attachments/assets/cc086603-25eb-46ba-b688-17414e33b974" />
-  &nbsp;
-  <img width="1179" height="2556" alt="Image" src="https://github.com/user-attachments/assets/f1ac456a-ddd5-4bb8-8623-0ec717603a01" />
-  &nbsp;
-  <img width="1206" height="2622" alt="Screenshot iPhone 17 Pro 10-12-2026 at 11 30 48 AM" src="https://github.com/user-attachments/assets/88ba84a1-440e-4630-b7dc-5ed6b4a6dbc1" />
+  
+<img width="400" height="870" alt="Screen Recording iPhone 17 Pro 11-12-2026 at 9 27 34 AM" src="https://github.com/user-attachments/assets/28f8a4a4-75aa-4b54-a06c-3fe11494db30" />
 
 </p>
 
